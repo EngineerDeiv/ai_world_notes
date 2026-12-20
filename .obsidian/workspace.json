@@ -1,0 +1,208 @@
+{
+  "main": {
+    "id": "c67e74e7005331da",
+    "type": "split",
+    "children": [
+      {
+        "id": "2375c403e1734a8f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "66dd8d61e04cc512",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Functional Programming and Lambdas"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "1ceb74f6b6498e0b",
+    "type": "split",
+    "children": [
+      {
+        "id": "2e7a50604d7e1a04",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9418e6f8fec6972b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "944f314948223249",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "5da10e8e5e4c75e0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "86f336f93f9fbcd3",
+    "type": "split",
+    "children": [
+      {
+        "id": "c4a964864f351c9e",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ddca897a7b0bf224",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "ebe6b52403c20ccf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "af7f2da582cafdc6",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "62c961eedf2811fa",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "e9a7ebabf856103b",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "66dd8d61e04cc512",
+  "lastOpenFiles": [
+    "Software Engineer/Concurrency vs Parallelism.md",
+    "Software Engineer/Design Architectures/Concurrency vs Parallelism.md",
+    "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+    "Software Engineer/Design Architectures/OOP/Object-Oriented Programming.md",
+    "Software Engineer/Design Architectures/Resilience Patterns/Resilience Patterns.md",
+    "Software Engineer/Bird's Eye View.md",
+    "Software Engineer/Development current status.md",
+    "Notes of AI agents, Ideas, Labs, ETC..md",
+    "AI Engineering/ADAN PROJECT - Tesis/What is Adam AI.md",
+    "AI Engineering/What is LLM.md",
+    "AI Engineering/What is LM.md",
+    "AI Engineering/What is an Artificial Intelligence.md",
+    "AI Engineering/What is a RAG.md",
+    "AI Engineering/Kind of Files in the AI World.md"
+  ]
+}
