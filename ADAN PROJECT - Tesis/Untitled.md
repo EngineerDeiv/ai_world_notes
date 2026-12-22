@@ -1,0 +1,1 @@
+sistema poliforme adapativo de sistemas procesados en paralelo que usarian las ias para procesar calculos y tareas desde sencillas hasta complejas en matematicas, LM, LLM, 
