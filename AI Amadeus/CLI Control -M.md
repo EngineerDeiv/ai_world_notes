@@ -1,0 +1,1 @@
+ Control-M has a Command Line Interface (CLI) provided through the [Install Control-M Automation API - ABR - Amadeus Business Rules - Confluence](https://amadeus.atlassian.net/wiki/spaces/AABR/pages/2657577488/Install+Control-M+Automation+API)
