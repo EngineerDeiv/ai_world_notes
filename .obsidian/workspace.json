@@ -15,7 +15,10 @@
               "state": {
                 "file": "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Functional Programming and Lambdas"
