@@ -54,15 +54,20 @@ Its four fundamental principles are:
 ## What is Abstraction?
 
 Abstraction is the principle of exposing essential functionality while hiding unnecessary implementation details.
+## What is Inheritance?
 
+Inheritance is an OOP principle that allows a class to reuse, extend or modify the attributes and methods of another class.
+
+There are two main components:
+- Parent class (Base class): Defines common attributes and methods.
+- Child class (Derived class): Inherits and extends the parent class.
 ## What is Polymorphism?
 
+Polymorphism is an OOP principle that allows different objects to respond differently to the same method call.
 
-
+In simple terms: Same method, different behavior.
 ## What is Composition?
 
 
-
-## What is Inheritance?
 
 
