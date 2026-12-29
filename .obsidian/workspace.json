@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+                "file": "Software Engineer/code_notes/python_world/oop/what is oop.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Functional Programming and Lambdas"
+              "title": "what is oop"
             }
           }
         ]
@@ -191,8 +191,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "9418e6f8fec6972b",
+  "active": "66dd8d61e04cc512",
   "lastOpenFiles": [
+ rescue/dev_stuff-2026-12-28
     "Software Engineer/code_notes/rust_world/hello_world/hello_cargo/target/debug/build/hello_cargo/88f9b14ba48586ac/fingerprint/bin-hello_cargo.json",
     "Software Engineer/code_notes/rust_world/hello_world/hello_cargo/target/debug/build/hello_cargo/88f9b14ba48586ac/fingerprint/bin-hello_cargo",
     "Software Engineer/code_notes/rust_world/hello_world/hello_cargo/target/debug/build/hello_cargo/88f9b14ba48586ac/fingerprint/dep-bin-hello_cargo",
@@ -204,13 +205,27 @@
     "Software Engineer/code_notes/rust_world/hello_world/hello_cargo/target/debug/build/hello_cargo/88f9b14ba48586ac/fingerprint/output-bin-hello_cargo",
     "Software Engineer/code_notes/rust_world/hello_world/hello_cargo/target/debug/build/hello_cargo/88f9b14ba48586ac/out/hello_cargo-88f9b14ba48586ac.d",
     "Software Engineer/code_notes/rust_world/hello_world/hello_cargo/target/debug/incremental/hello_cargo-14z8xqgvm0sao/s-hphqp8jc9p-11gvz9a-working/dep-graph.part.bin",
+    "Software Engineer/code_notes/python_world/oop/composition.py",
+    "Software Engineer/code_notes/python_world/oop/inheritance.py",
+    "Software Engineer/code_notes/python_world/oop/inheritance.PY",
+    "Software Engineer/code_notes/python_world/oop/polymorphism.py",
+    "Software Engineer/code_notes/python_world/oop/Inheritance.PY",
+    "Software Engineer/code_notes/python_world/oop/abstraction.py",
+    "Software Engineer/code_notes/python_world/oop/encapsulation.py",
+    "Software Engineer/code_notes/python_world/oop/ex1.py",
+    "Prompt Engineer/General Prompt.md",
+    "Software Engineer/code_notes/python_world/oop/what is oop.md",
+    "Software Engineer/code_notes/python_world/oop/what is oop",
+    "Software Engineer/code_notes/python_world/Math/fraction_practice.py",
+    "Software Engineer/code_notes/python_world/Math/__pycache__/fractions.cpython-314.pyc",
+    "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
+    dev_stuff
     "Software Engineer/code_notes/Temary.md",
     "Software Engineer/code_notes/Data Structures.md",
     "code_notes/Temary.md",
     "code_notes/Data Structures.md",
     "Software Engineer/Concurrency vs Parallelism.md",
     "Software Engineer/Design Architectures/Concurrency vs Parallelism.md",
-    "Software Engineer/Design Architectures/F.P (Lambdas)/Functional Programming and Lambdas.md",
     "Software Engineer/Design Architectures/OOP/Object-Oriented Programming.md",
     "Software Engineer/Design Architectures/Resilience Patterns/Resilience Patterns.md",
     "Software Engineer/Bird's Eye View.md",
